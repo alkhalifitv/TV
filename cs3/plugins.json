@@ -1,476 +1,478 @@
 [
     {
-        "iconUrl": "https://alkhalifitv.github.io/TV/logo/AnimeIndo.png",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/alkhalifitv/TV",
-        "fileSize": 13303,
+        "url": "https://alkhalifitv.github.io/TV/cs3/AlkhalifiIPTV.cs3",
         "status": 1,
-        "language": "id",
+        "version": 1,
+        "name": "AlkhalifiIPTV",
+        "internalName": "AlkhalifiIPTV",
         "authors": [
-            "Hexated",
-            "Alkhalifitv"
+            "alkhalifitv"
         ],
+        "description": "Live IPTV channels from the Alkhalifi TV playlist",
+        "fileSize": 11236,
+        "repositoryUrl": "https://github.com/alkhalifitv/TV",
+        "language": "id",
         "tvTypes": [
-            "AnimeMovie",
-            "OVA",
-            "Anime"
+            "Live"
         ],
-        "version": 25,
-        "internalName": "AnimeIndo",
-        "description": "AnimeIndo - Streaming Anime Sub Indo",
-        "url": "https://alkhalifitv.github.io/TV/cs3/AnimeIndo.cs3",
-        "name": "AnimeIndo"
+        "iconUrl": "https://alkhalifitv.github.io/TV/logo/AlkhalifiIPTV.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-c94f12d55dd5080fbfcc9612e96ce78520f4cd9aa4b500e3101e823351fcbb31"
     },
     {
-        "iconUrl": "https://alkhalifitv.github.io/TV/logo/AnimeSail.png",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/alkhalifitv/TV",
-        "fileSize": 18051,
+        "url": "https://alkhalifitv.github.io/TV/cs3/Dubbindo.cs3",
         "status": 1,
-        "language": "id",
-        "authors": [
-            "Hexated",
-            "Alkhalifitv"
-        ],
-        "tvTypes": [
-            "AnimeMovie",
-            "Anime",
-            "OVA"
-        ],
-        "version": 11,
-        "internalName": "AnimeSail",
-        "description": "AnimeMovie, Anime, OVA",
-        "url": "https://alkhalifitv.github.io/TV/cs3/AnimeSail.cs3",
-        "name": "AnimeSail"
-    },
-    {
-        "iconUrl": "https://alkhalifitv.github.io/TV/logo/Dubbindo.png",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/alkhalifitv/TV",
-        "fileSize": 12593,
-        "status": 1,
-        "language": "id",
+        "version": 2,
+        "name": "Dubbindo",
+        "internalName": "Dubbindo",
         "authors": [
             "Alkhalifitv"
         ],
+        "description": "Dubindo - Movie dubbing Indonesia",
+        "fileSize": 14389,
+        "repositoryUrl": "https://github.com/alkhalifitv/TV",
+        "language": "id",
         "tvTypes": [
             "TvSeries",
             "Movie",
             "Cartoon",
             "Anime"
         ],
-        "version": 2,
-        "internalName": "Dubbindo",
-        "description": "Dubindo - Movie dubbing Indonesia",
-        "url": "https://alkhalifitv.github.io/TV/cs3/Dubbindo.cs3",
-        "name": "Dubbindo"
+        "iconUrl": "https://alkhalifitv.github.io/TV/logo/Dubbindo.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-2c24379d24d392af336dae2d9da6743ce7969df5a458929ca8cae652282b4eae"
     },
     {
+        "url": "https://alkhalifitv.github.io/TV/cs3/Dutamovie.cs3",
+        "status": 1,
+        "version": 13,
+        "name": "Dutamovie",
+        "internalName": "Dutamovie",
+        "authors": [
+            "Alkhalifitv"
+        ],
+        "description": "AsianDrama, TvSeries, Movie",
+        "fileSize": 33540,
+        "repositoryUrl": "https://github.com/alkhalifitv/TV",
+        "language": "id",
+        "tvTypes": [
+            "AsianDrama",
+            "TvSeries",
+            "Movie"
+        ],
         "iconUrl": "https://alkhalifitv.github.io/TV/logo/Dutamovie.png",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/alkhalifitv/TV",
-        "fileSize": 30460,
+        "fileHash": "sha256-696b337b836e3ac679eb84265e19ca6f2df9fdb2692988479e748449c80ccfc1"
+    },
+    {
+        "url": "https://alkhalifitv.github.io/TV/cs3/FilmKita.cs3",
         "status": 1,
-        "language": "id",
+        "version": 2,
+        "name": "FilmKita",
+        "internalName": "FilmKita",
         "authors": [
             "Alkhalifitv"
         ],
+        "description": "Film Kita - Nonton Film Subtitle Indonesia",
+        "fileSize": 27885,
+        "repositoryUrl": "https://github.com/alkhalifitv/TV",
+        "language": "id",
         "tvTypes": [
             "AsianDrama",
             "TvSeries",
             "Movie"
         ],
-        "version": 13,
-        "internalName": "Dutamovie",
-        "description": "AsianDrama, TvSeries, Movie",
-        "url": "https://alkhalifitv.github.io/TV/cs3/Dutamovie.cs3",
-        "name": "Dutamovie"
-    },
-    {
         "iconUrl": "https://alkhalifitv.github.io/TV/logo/FilmKita.png",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/alkhalifitv/TV",
-        "fileSize": 25118,
+        "fileHash": "sha256-d16de979fbe905b7dbbec873fe1e7c7c98e959c57016d52ea9489c52b0e9e635"
+    },
+    {
+        "url": "https://alkhalifitv.github.io/TV/cs3/Filmlokal.cs3",
         "status": 1,
-        "language": "id",
+        "version": 1,
+        "name": "Filmlokal",
+        "internalName": "Filmlokal",
         "authors": [
             "Alkhalifitv"
         ],
+        "description": "Film Lokal - Nonton Film Subtitle Indonesia",
+        "fileSize": 25944,
+        "repositoryUrl": "https://github.com/alkhalifitv/TV",
+        "language": "id",
         "tvTypes": [
             "AsianDrama",
             "TvSeries",
             "Movie"
         ],
-        "version": 2,
-        "internalName": "FilmKita",
-        "description": "Film Kita - Nonton Film Subtitle Indonesia",
-        "url": "https://alkhalifitv.github.io/TV/cs3/FilmKita.cs3",
-        "name": "FilmKita"
-    },
-    {
         "iconUrl": "https://alkhalifitv.github.io/TV/logo/Filmlokal.png",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/alkhalifitv/TV",
-        "fileSize": 23990,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Alkhalifitv"
-        ],
-        "tvTypes": [
-            "AsianDrama",
-            "TvSeries",
-            "Movie"
-        ],
-        "version": 1,
-        "internalName": "Filmlokal",
-        "description": "Film Lokal - Nonton Film Subtitle Indonesia",
-        "url": "https://alkhalifitv.github.io/TV/cs3/Filmlokal.cs3",
-        "name": "Filmlokal"
+        "fileHash": "sha256-a7d5b56bf77b91942e1b1846fa7da35b887910618975ebc098d2858ccfc011b6"
     },
     {
-        "iconUrl": "https://alkhalifitv.github.io/TV/logo/Fufafilm.png",
-        "jarFileSize": 112997,
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/alkhalifitv/TV",
-        "fileSize": 25182,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Alkhalifitv"
-        ],
-        "tvTypes": [
-            "AsianDrama",
-            "TvSeries",
-            "Movie"
-        ],
-        "version": 2,
-        "internalName": "Fufafilm",
-        "jarUrl": "https://alkhalifitv.github.io/TV/cs3/Fufafilm.jar",
-        "description": "Fufafilm - Streaming Movie and TV Series",
         "url": "https://alkhalifitv.github.io/TV/cs3/Fufafilm.cs3",
-        "name": "Fufafilm"
+        "status": 1,
+        "version": 2,
+        "name": "Fufafilm",
+        "internalName": "Fufafilm",
+        "authors": [
+            "Alkhalifitv"
+        ],
+        "description": "Fufafilm - Streaming Movie and TV Series",
+        "fileSize": 27890,
+        "repositoryUrl": "https://github.com/alkhalifitv/TV",
+        "language": "id",
+        "tvTypes": [
+            "AsianDrama",
+            "TvSeries",
+            "Movie"
+        ],
+        "iconUrl": "https://alkhalifitv.github.io/TV/logo/Fufafilm.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-1b51bc99495fe27fcf8ac8a8820dc2002e547bf425365a1b19c933fcef73f754",
+        "jarFileSize": 117873,
+        "jarUrl": "https://alkhalifitv.github.io/TV/cs3/Fufafilm.jar",
+        "jarHash": "sha256-33b70b3bf1f582efe21a8bc11e6ee737e8a4e9de69591aff0f0d46645f5d16a1"
     },
     {
-        "iconUrl": "https://alkhalifitv.github.io/TV/logo/Idlix.png",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/alkhalifitv/TV",
-        "fileSize": 24561,
+        "url": "https://alkhalifitv.github.io/TV/cs3/Idlix.cs3",
         "status": 1,
-        "language": "id",
+        "version": 2,
+        "name": "Idlix",
+        "internalName": "Idlix",
         "authors": [
             "Hexated",
             "alkhalifitv"
         ],
+        "description": "Idlix - Movie subtitle Indonesia",
+        "fileSize": 28216,
+        "repositoryUrl": "https://github.com/alkhalifitv/TV",
+        "language": "id",
         "tvTypes": [
             "TvSeries",
             "Movie",
             "Anime",
             "AsianDrama"
         ],
-        "version": 2,
-        "internalName": "Idlix",
-        "description": "Idlix - Movie subtitle Indonesia",
-        "url": "https://alkhalifitv.github.io/TV/cs3/Idlix.cs3",
-        "name": "Idlix"
+        "iconUrl": "https://alkhalifitv.github.io/TV/logo/Idlix.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-d25eec66372909ae2af9018814c72efcdaea6fa5f83d59ca57c4346f32d55af2"
     },
     {
+        "url": "https://alkhalifitv.github.io/TV/cs3/Indomax.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "Indomax",
+        "internalName": "Indomax",
+        "authors": [
+            "Alkhalifitv"
+        ],
+        "description": "IndoMax - AsianDrama, TvSeries, Movie",
+        "fileSize": 26941,
+        "repositoryUrl": "https://github.com/alkhalifitv/TV",
+        "language": "id",
+        "tvTypes": [
+            "AsianDrama",
+            "TvSeries",
+            "Movie"
+        ],
         "iconUrl": "https://alkhalifitv.github.io/TV/logo/Indomax.png",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/alkhalifitv/TV",
-        "fileSize": 24722,
+        "fileHash": "sha256-a99a7f0786f1b179a21fd11c845292f870fdd7ecbe4af1b4248e61297c6e6212"
+    },
+    {
+        "url": "https://alkhalifitv.github.io/TV/cs3/Kawanfilm.cs3",
         "status": 1,
-        "language": "id",
+        "version": 4,
+        "name": "Kawanfilm",
+        "internalName": "Kawanfilm",
         "authors": [
             "Alkhalifitv"
         ],
+        "description": "Nonton Film Subtitle Indonesia",
+        "fileSize": 30996,
+        "repositoryUrl": "https://github.com/alkhalifitv/TV",
+        "language": "id",
         "tvTypes": [
             "AsianDrama",
             "TvSeries",
             "Movie"
         ],
-        "version": 1,
-        "internalName": "Indomax",
-        "description": "IndoMax - AsianDrama, TvSeries, Movie",
-        "url": "https://alkhalifitv.github.io/TV/cs3/Indomax.cs3",
-        "name": "Indomax"
-    },
-    {
         "iconUrl": "https://alkhalifitv.github.io/TV/logo/Kawanfilm.png",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/alkhalifitv/TV",
-        "fileSize": 28273,
+        "fileHash": "sha256-3f811952337ca9b8def5e3ae16753a19874a059f78d5f1f451b75ceec47badd5"
+    },
+    {
+        "url": "https://alkhalifitv.github.io/TV/cs3/Kissasian.cs3",
         "status": 1,
-        "language": "id",
+        "version": 3,
+        "name": "Kissasian",
+        "internalName": "Kissasian",
         "authors": [
             "Alkhalifitv"
         ],
+        "description": "Kiss Asian - SerialTV & Movie",
+        "fileSize": 30619,
+        "repositoryUrl": "https://github.com/alkhalifitv/TV",
+        "language": "id",
         "tvTypes": [
             "AsianDrama",
             "TvSeries",
             "Movie"
         ],
-        "version": 4,
-        "internalName": "Kawanfilm",
-        "description": "Nonton Film Subtitle Indonesia",
-        "url": "https://alkhalifitv.github.io/TV/cs3/Kawanfilm.cs3",
-        "name": "Kawanfilm"
-    },
-    {
         "iconUrl": "https://alkhalifitv.github.io/TV/logo/Kissasian.png",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/alkhalifitv/TV",
-        "fileSize": 26884,
+        "fileHash": "sha256-5bff2de7e712a82f0a90b8ff5cd8164e650af8e7530d93f0dd8f8055c9a413bc"
+    },
+    {
+        "url": "https://alkhalifitv.github.io/TV/cs3/Klikxxi.cs3",
         "status": 1,
-        "language": "id",
+        "version": 8,
+        "name": "Klikxxi",
+        "internalName": "Klikxxi",
         "authors": [
             "Alkhalifitv"
         ],
+        "description": "Nonton Hiburan TvSeries & Movie",
+        "fileSize": 20262,
+        "repositoryUrl": "https://github.com/alkhalifitv/TV",
+        "language": "id",
         "tvTypes": [
-            "AsianDrama",
             "TvSeries",
             "Movie"
         ],
-        "version": 3,
-        "internalName": "Kissasian",
-        "description": "Kiss Asian - SerialTV & Movie",
-        "url": "https://alkhalifitv.github.io/TV/cs3/Kissasian.cs3",
-        "name": "Kissasian"
-    },
-    {
         "iconUrl": "https://alkhalifitv.github.io/TV/logo/Klikxxi.png",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/alkhalifitv/TV",
-        "fileSize": 18417,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Alkhalifitv"
-        ],
-        "tvTypes": [
-            "TvSeries",
-            "Movie"
-        ],
-        "version": 8,
-        "internalName": "Klikxxi",
-        "description": "Nonton Hiburan TvSeries & Movie",
-        "url": "https://alkhalifitv.github.io/TV/cs3/Klikxxi.cs3",
-        "name": "Klikxxi"
+        "fileHash": "sha256-37112b7af65a380d59f782fd254847f7e6dd662579aa5268a3f8b0c0e9a6418b"
     },
     {
-        "iconUrl": "https://alkhalifitv.github.io/TV/logo/LayarKaca.png",
-        "jarFileSize": 81566,
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/alkhalifitv/TV",
-        "fileSize": 19384,
+        "url": "https://alkhalifitv.github.io/TV/cs3/LayarKaca.cs3",
         "status": 1,
-        "language": "id",
+        "version": 5,
+        "name": "LayarKaca",
+        "internalName": "LayarKaca",
         "authors": [
             "Alkhalifitv"
         ],
+        "description": "LayarKaca nonton movie streaming subtitle indonesia",
+        "fileSize": 21146,
+        "repositoryUrl": "https://github.com/alkhalifitv/TV",
+        "language": "id",
         "tvTypes": [
             "AsianDrama",
             "TvSeries",
             "Movie"
         ],
-        "version": 5,
-        "internalName": "LayarKaca",
+        "iconUrl": "https://alkhalifitv.github.io/TV/logo/LayarKaca.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-03dcdbe24aa94ec7f71fafbb261598b101eb8e23562ba22a1a68506635f4ce3c",
+        "jarFileSize": 84321,
         "jarUrl": "https://alkhalifitv.github.io/TV/cs3/LayarKaca.jar",
-        "description": "LayarKaca nonton movie streaming subtitle indonesia",
-        "url": "https://alkhalifitv.github.io/TV/cs3/LayarKaca.cs3",
-        "name": "LayarKaca"
+        "jarHash": "sha256-bc3ce5dec40cc52c53910e837ab2c5e435dc519f0ba84eefadacebc0b913b20f"
     },
     {
-        "iconUrl": "https://alkhalifitv.github.io/TV/logo/LayarWarna.png",
-        "jarFileSize": 78064,
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/alkhalifitv/TV",
-        "fileSize": 19611,
+        "url": "https://alkhalifitv.github.io/TV/cs3/LayarWarna.cs3",
         "status": 1,
-        "language": "id",
+        "version": 1,
+        "name": "LayarWarna",
+        "internalName": "LayarWarna",
         "authors": [
             "Alkhalifitv"
         ],
+        "description": "LayarWarna - Streaming Movie Sub Indo",
+        "fileSize": 22822,
+        "repositoryUrl": "https://github.com/alkhalifitv/TV",
+        "language": "id",
         "tvTypes": [
             "Movie",
             "TvSeries",
             "AsianDrama"
         ],
-        "version": 1,
-        "internalName": "LayarWarna",
+        "iconUrl": "https://alkhalifitv.github.io/TV/logo/LayarWarna.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-23bd72e73d00c9c5ddb21c9a85c9d822574dbd37e192fa3a892194578f14b2de",
+        "jarFileSize": 82119,
         "jarUrl": "https://alkhalifitv.github.io/TV/cs3/LayarWarna.jar",
-        "description": "LayarWarna - Streaming Movie Sub Indo",
-        "url": "https://alkhalifitv.github.io/TV/cs3/LayarWarna.cs3",
-        "name": "LayarWarna"
+        "jarHash": "sha256-ed2745700f566a516a8fa67a0207813553dfb10aedb6fc9d8a354774d3386edd"
     },
     {
-        "iconUrl": "https://alkhalifitv.github.io/TV/logo/MaxMovie.png",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/alkhalifitv/TV",
-        "fileSize": 24919,
+        "url": "https://alkhalifitv.github.io/TV/cs3/MaxMovie.cs3",
         "status": 1,
-        "language": "id",
+        "version": 1,
+        "name": "MaxMovie",
+        "internalName": "MaxMovie",
         "authors": [
             "Alkhalifitv"
         ],
+        "description": "Premium porn with 4K support (use VPN if links not working)",
+        "fileSize": 27906,
+        "repositoryUrl": "https://github.com/alkhalifitv/TV",
+        "language": "id",
         "tvTypes": [
             "NSFW"
         ],
-        "version": 1,
-        "internalName": "MaxMovie",
-        "description": "Premium porn with 4K support (use VPN if links not working)",
-        "url": "https://alkhalifitv.github.io/TV/cs3/MaxMovie.cs3",
-        "name": "MaxMovie"
+        "iconUrl": "https://alkhalifitv.github.io/TV/logo/MaxMovie.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-8806a1d6d06fb6ef6ca6f5d6ec580ef67c5922bb148e39931839fde7b769121f"
     },
     {
+        "url": "https://alkhalifitv.github.io/TV/cs3/MovieBox.cs3",
+        "status": 1,
+        "version": 4,
+        "name": "MovieBox",
+        "internalName": "MovieBox",
+        "authors": [
+            "Alkhalifitv"
+        ],
+        "description": "Multi Language Movies and Series Provider",
+        "fileSize": 52066,
+        "repositoryUrl": "https://github.com/alkhalifitv/TV",
+        "language": "id",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
         "iconUrl": "https://alkhalifitv.github.io/TV/logo/MovieBox.png",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/alkhalifitv/TV",
-        "fileSize": 40801,
+        "fileHash": "sha256-9757a33056cd4a69984b9eb3e2f2d984157d4c5dbb2d1f99a4e64ad16a0266d5"
+    },
+    {
+        "url": "https://alkhalifitv.github.io/TV/cs3/Netmirror.cs3",
         "status": 1,
-        "language": "id",
+        "version": 42,
+        "name": "Netmirror",
+        "internalName": "Netmirror",
         "authors": [
             "Alkhalifitv"
         ],
+        "description": "Netflix, PrimeVideo, Disney+ Hotstar Contents in Multiple Languages",
+        "fileSize": 57530,
+        "repositoryUrl": "https://github.com/alkhalifitv/TV",
+        "language": "id",
         "tvTypes": [
             "Movie",
             "TvSeries"
         ],
-        "version": 4,
-        "internalName": "MovieBox",
-        "description": "Multi Language Movies and Series Provider",
-        "url": "https://alkhalifitv.github.io/TV/cs3/MovieBox.cs3",
-        "name": "MovieBox"
-    },
-    {
         "iconUrl": "https://alkhalifitv.github.io/TV/logo/Netmirror.png",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/alkhalifitv/TV",
-        "fileSize": 51225,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Alkhalifitv"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 42,
-        "internalName": "Netmirror",
-        "description": "Netflix, PrimeVideo, Disney+ Hotstar Contents in Multiple Languages",
-        "url": "https://alkhalifitv.github.io/TV/cs3/Netmirror.cs3",
-        "name": "Netmirror"
+        "fileHash": "sha256-9e040a4a1a85a928c1a9bc90cf83a697cc08b1d91ea0c79b5ad87ed0d9104c05"
     },
     {
-        "iconUrl": "https://alkhalifitv.github.io/TV/logo/Ngefilm.png",
-        "jarFileSize": 94156,
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/alkhalifitv/TV",
-        "fileSize": 21014,
+        "url": "https://alkhalifitv.github.io/TV/cs3/Ngefilm.cs3",
         "status": 1,
-        "language": "id",
+        "version": 1,
+        "name": "Ngefilm",
+        "internalName": "Ngefilm",
         "authors": [
             "Alkhalifitv"
         ],
+        "description": "Ngefilm - Streaming Movie and TV Series",
+        "fileSize": 22280,
+        "repositoryUrl": "https://github.com/alkhalifitv/TV",
+        "language": "id",
         "tvTypes": [
             "AsianDrama",
             "TvSeries",
             "Movie"
         ],
-        "version": 1,
-        "internalName": "Ngefilm",
+        "iconUrl": "https://alkhalifitv.github.io/TV/logo/Ngefilm.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-81f83f6290d5975e8cb5b959a6261b5e1e115e74e77dca903146e7cda1438128",
+        "jarFileSize": 96529,
         "jarUrl": "https://alkhalifitv.github.io/TV/cs3/Ngefilm.jar",
-        "description": "Ngefilm - Streaming Movie and TV Series",
-        "url": "https://alkhalifitv.github.io/TV/cs3/Ngefilm.cs3",
-        "name": "Ngefilm"
+        "jarHash": "sha256-a4edb90f3563fd87d789b9ea66bfb3eee31794145737f774d33c7f928d48a3f5"
     },
     {
+        "url": "https://alkhalifitv.github.io/TV/cs3/Nomat.cs3",
+        "status": 1,
+        "version": 4,
+        "name": "Nomat",
+        "internalName": "Nomat",
+        "authors": [
+            "Alkhalifitv"
+        ],
+        "description": "Nonton AsianDrama, TvSeries, Movie",
+        "fileSize": 16073,
+        "repositoryUrl": "https://github.com/alkhalifitv/TV",
+        "language": "id",
+        "tvTypes": [
+            "AsianDrama",
+            "TvSeries",
+            "Movie"
+        ],
         "iconUrl": "https://alkhalifitv.github.io/TV/logo/Nomat.png",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/alkhalifitv/TV",
-        "fileSize": 14694,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Alkhalifitv"
-        ],
-        "tvTypes": [
-            "AsianDrama",
-            "TvSeries",
-            "Movie"
-        ],
-        "version": 4,
-        "internalName": "Nomat",
-        "description": "Nonton AsianDrama, TvSeries, Movie",
-        "url": "https://alkhalifitv.github.io/TV/cs3/Nomat.cs3",
-        "name": "Nomat"
+        "fileHash": "sha256-80bd4009427d777643e5bf760fb8e1f4edf545cd655efe9cb879db32cae07e43"
     },
     {
-        "iconUrl": "https://alkhalifitv.github.io/TV/logo/Pusatfilm.png",
-        "jarFileSize": 74188,
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/alkhalifitv/TV",
-        "fileSize": 17937,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Alkhalifitv"
-        ],
-        "tvTypes": [
-            "AsianDrama",
-            "TvSeries",
-            "Movie"
-        ],
-        "version": 1,
-        "internalName": "Pusatfilm",
-        "jarUrl": "https://alkhalifitv.github.io/TV/cs3/Pusatfilm.jar",
-        "description": "PusatFilm - Streaming Movie and TV Series",
         "url": "https://alkhalifitv.github.io/TV/cs3/Pusatfilm.cs3",
-        "name": "Pusatfilm"
-    },
-    {
-        "iconUrl": "https://alkhalifitv.github.io/TV/logo/Sarangfilm.png",
-        "jarFileSize": 114862,
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/alkhalifitv/TV",
-        "fileSize": 26406,
         "status": 1,
-        "language": "id",
+        "version": 1,
+        "name": "Pusatfilm",
+        "internalName": "Pusatfilm",
         "authors": [
             "Alkhalifitv"
         ],
+        "description": "PusatFilm - Streaming Movie and TV Series",
+        "fileSize": 19187,
+        "repositoryUrl": "https://github.com/alkhalifitv/TV",
+        "language": "id",
+        "tvTypes": [
+            "AsianDrama",
+            "TvSeries",
+            "Movie"
+        ],
+        "iconUrl": "https://alkhalifitv.github.io/TV/logo/Pusatfilm.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-27051d0ef149d430879d6bd878a1b56848018d886f4ab3be7da1208995d44a65",
+        "jarFileSize": 75898,
+        "jarUrl": "https://alkhalifitv.github.io/TV/cs3/Pusatfilm.jar",
+        "jarHash": "sha256-f3d1119dfcf3470a09bfa5a80aa50d4b475149b8b8c7c07b0d44043a0ddb2557"
+    },
+    {
+        "url": "https://alkhalifitv.github.io/TV/cs3/Sarangfilm.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "Sarangfilm",
+        "internalName": "Sarangfilm",
+        "authors": [
+            "Alkhalifitv"
+        ],
+        "description": "Sarangfilm - Streaming Movie and TV Series",
+        "fileSize": 28624,
+        "repositoryUrl": "https://github.com/alkhalifitv/TV",
+        "language": "id",
         "tvTypes": [
             "Movie",
             "TvSeries",
             "AsianDrama"
         ],
-        "version": 1,
-        "internalName": "Sarangfilm",
+        "iconUrl": "https://alkhalifitv.github.io/TV/logo/Sarangfilm.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-48982daa62254d60836d82191ba50ef26ab3006ec697bdf865bef2dd6f682b14",
+        "jarFileSize": 118997,
         "jarUrl": "https://alkhalifitv.github.io/TV/cs3/Sarangfilm.jar",
-        "description": "Sarangfilm - Streaming Movie and TV Series",
-        "url": "https://alkhalifitv.github.io/TV/cs3/Sarangfilm.cs3",
-        "name": "Sarangfilm"
+        "jarHash": "sha256-9c2c90c2104c0dac3eae2c2f20fdaf2c1bd96414ac2b01608f78cc80493b4a5d"
     },
     {
-        "iconUrl": "https://alkhalifitv.github.io/TV/logo/SaveFilm.png",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/alkhalifitv/TV",
-        "fileSize": 25095,
+        "url": "https://alkhalifitv.github.io/TV/cs3/SaveFilm.cs3",
         "status": 1,
-        "language": "id",
+        "version": 1,
+        "name": "SaveFilm",
+        "internalName": "SaveFilm",
         "authors": [
             "Alkhalifitv"
         ],
+        "description": "SaveFilm - AsianDrama, TvSeries, Movie",
+        "fileSize": 27928,
+        "repositoryUrl": "https://github.com/alkhalifitv/TV",
+        "language": "id",
         "tvTypes": [
             "AsianDrama",
             "TvSeries",
             "Movie"
         ],
-        "version": 1,
-        "internalName": "SaveFilm",
-        "description": "SaveFilm - AsianDrama, TvSeries, Movie",
-        "url": "https://alkhalifitv.github.io/TV/cs3/SaveFilm.cs3",
-        "name": "SaveFilm"
+        "iconUrl": "https://alkhalifitv.github.io/TV/logo/SaveFilm.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-21fc6d7da9d76e04306670f8a5c7ff027ee34b09f35d5d87ec47b5df0f5b619d"
     }
 ]
